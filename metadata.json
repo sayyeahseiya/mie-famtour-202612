@@ -1,0 +1,6 @@
+{
+  "name": "2026 三重縣 FAM Tour 考察行程",
+  "description": "台灣旅行社同業專用：2026年12月三重縣南紀・伊勢志摩五日考察行程、每日路線地圖與實務視察指南。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

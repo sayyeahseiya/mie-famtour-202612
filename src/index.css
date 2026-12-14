@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Hiragino Sans", sans-serif;
+    --font-serif: "Noto Serif TC", "PingFang TC", "PMingLiU", serif;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+/* Custom Leaflet marker & popup refinement */
+.fam-map-marker {
+  background: transparent;
+  border: none;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 10px;
+  box-shadow: 0 8px 24px -4px rgba(15, 41, 66, 0.16);
+  border: 1px solid #e2e8f0;
+  padding: 0;
+}
+
+.leaflet-popup-content {
+  margin: 10px 12px;
+  font-family: var(--font-sans);
+  line-height: 1.45;
+}
+
+.leaflet-container {
+  font-family: var(--font-sans);
+  background-color: #eef2f5;
+}
+
+/* Hide scrollbars on horizontal day filter strip while preserving smooth touch scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
